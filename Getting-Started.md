@@ -9,4 +9,4 @@ Updates will be applied after a reboot. Updates will download automatically, so 
 
 Also you can run `update-firmware` to make sure your firmware is up to date. 
 
-If you need help with something ping the Origami Discord server [here](https://discord.com/channels/1434166231274885313/1434166233816764529).
+If you need help with something ping the Origami Discord server [here](https://discord.gg/CEvU5QqW).

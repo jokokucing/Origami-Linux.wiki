@@ -3,7 +3,7 @@
 After installation is complete, the apps in the cosmic store won't show just yet. 
 Don't worry they are just updating the package list.
 
-Meanwhile you can make sure your system is up to day by running `update` in the terminal.
+Meanwhile you can make sure your system is up to date by running `update` in the terminal.
 
 Updates will be applied after a reboot. Updates will download automatically, so you really don't need to update manually (unless you want to).
 

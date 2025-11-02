@@ -1,0 +1,12 @@
+# Welcome to the Origami Linux.
+
+After installation is complete, the apps in the cosmic store won't show just yet. 
+Don't worry they are just updating the package list.
+
+Meanwhile you can make sure your system is up to day by running `update` in the terminal.
+
+Updates will be applied after a reboot. Updates will download automatically, so you really don't need to update manually (unless you want to).
+
+Also you can run `update-firmware` to make sure your firmware is up to date. 
+
+If you need help with something ping the Origami Discord server [here](https://discord.com/channels/1434166231274885313/1434166233816764529).

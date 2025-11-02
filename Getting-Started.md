@@ -9,4 +9,6 @@ Updates will be applied after a reboot. Updates will download automatically, so 
 
 Also you can run `update-firmware` to make sure your firmware is up to date. 
 
+**Origami does not ship with a browser. You can install your favorite from the Cosmic Store.**
+
 If you need help with something ping the Origami Discord server [here](https://discord.gg/CEvU5QqW).
